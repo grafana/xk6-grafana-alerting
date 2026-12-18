@@ -9,7 +9,7 @@ on:
 jobs:
   release:
     name: Release
-    uses: grafana/xk6/.github/workflows/extension-release.yml@1b1399b813bff674280427ddf64311c652f32888 # v1.5.1
+    uses: grafana/xk6/.github/workflows/extension-release.yml@1afda8d040ea121ebb5532ac9f98d652fcb87675 # v1.5.2
     permissions:
       contents: write
     with:
